@@ -1,0 +1,15 @@
+Etant donné le fichier ISO téléchargé et VirtualBox installé, il faudrait : 
+ 1 - Créer une VM dans VirtualBox
+    - RAM : 2 Go
+    - CPU : 2 Cœurs
+    - Disque : 50 GO
+         - Créer un nouveau disque dur, 
+         - Il doit être dynamiquement alloué
+ 2 - Monter notre fichier ISO dans la VM (Insertion du CD d’installation)
+ 3 - Démarrer la VM et Lancer l’installation de notre système linux
+ 4 - une fois l'installation terminée, stopper la machine et éjectez le cd d'installation
+ 5 - Démarrer à nouveau la machine afin d'entrer dans le programme de bienvenue
+     => Vous devrez créer votre utilisateur à cette étape.
+ 6 - Découvrez l’interface graphique de votre système, et ouvrir l'application "Terminal"
+ 7 - Félicitation, mission accomplie !
+ 

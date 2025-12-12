@@ -1,0 +1,25 @@
+Exercice 1 : 
+1 - Vérifier si le paquet apache (httpd sous redhat et dérivés) est installé : 
+2 - Supprimer le s'il est déja installé 
+3 - Quelle option de yum permet de ne pas confirmer le processus d'installation manuellement ? 
+4 - Rechercher toutes les versions de httpd disponbles
+5 - Installer une version antérieure de votre choix
+6 - Upgrader le paquet vers la version la plus à jour possible
+7 - De quel dépot provient le paquet httpd, et quelle est sa version ?
+8 - Le système est -il à jour ? 
+9 - Mettre à jour le système si besoin
+10 - Quel est le chemin absolu de la commande httpd sur votre système de fichier ? 
+11 - De quel paquet provient le fichier /usr/sbin/httpd ? 
+11 - Déplacer le fichier /usr/sbin/httpd dans votre répertoire personnel de travail et 
+     tenter de démarrer apache
+12 - Le serveur démarre t-il ?
+13 - Tenter de résoudre le problème en ré-installant le paquet httpd sans utiliser l'option 
+     remove de yum. 
+14 - Le fichier /usr/sbin/httpd est - il de nouveau disponible ?
+15 - A l'aide de la commande rpm, affichier la liste des fichiers fournis par le paquet httpd
+16 - Vérifier si la commande "repoquery" existe. Installer le paquet yum-utils si ça n'existe pas.
+17 - Après installation de yum-utils , que conclure à propos de la commande repoquery ?
+18 - A l'aide de la commande repoquery, afficher la liste des fichiers fournis par le paquet httpd
+16 - Afficher la liste des paquets installés sur la machine à l'aide la commande rpm
+17 - Quelle option peut - on rajouter à la commande précédente pour afficher les dates 
+     d'installation des paquets par ordre de dernière installation ? 
